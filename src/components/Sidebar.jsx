@@ -18,7 +18,7 @@ const Sidebar = () => {
       style={{ width: extended ? "220px" : "60px" }}
       onMouseEnter={() => {
         setExtended(true);
-        setShow(true);w
+        setShow(true);
       }}
       onMouseLeave={() => {
         setExtended(false);

@@ -1,4 +1,3 @@
-import React from "react";
 import { useFavoriteContext } from "../context/FavoriteContext";
 import MovieCard from "../components/MovieCard";
 
