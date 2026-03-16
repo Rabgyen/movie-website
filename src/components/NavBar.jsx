@@ -66,7 +66,7 @@ const NavBar = ({onSearch}) => {
             </div>:null}
         </div> 
       </div>
-      <div className="flex justify-center items-center gap-2 py-1.5 pl-1.5 pr-3   bg-[#2b2b2b] rounded-full">
+      <div className="flex justify-center items-center gap-2 py-1.5 pl-1.5 pr-3 bg-[#2b2b2b] rounded-full">
         <div className="h-[30px] w-[30px] rounded-full border-1 border-white">
           <img
             src={userProfilePlaceholder}

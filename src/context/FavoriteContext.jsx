@@ -28,7 +28,7 @@ export const FavoriteMovieProvider = ({ children }) => {
     favoriteMovie,
     addToFavorites,
     removeFromFavorite,
-    isFavoriteMovie,
+    isFavoriteMovie,  
   };
 
   return <FavoriteContext.Provider value={value}>{children}</FavoriteContext.Provider>;
