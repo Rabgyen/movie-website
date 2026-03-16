@@ -4,7 +4,7 @@ Movie Website is a responsive web application that allows users to explore popul
 
 🌟 Features
 
-Popular Movies: Shows trending movies with posters, ratings, and release dates.
+Popular Movies: Shows trending movies with posters.
 
 Movie Browsing: Users can search and explore movies by title.
 
@@ -21,11 +21,11 @@ API: TMDb API
 
 Video Integration: YouTube for trailers
 
-Deployment: GitHub Pages / Netlify (replace with your deployment platform)
+Deployment: GitHub Pages 
 
 🚀 Live Demo
 
-Check out the live app here: [Movie Website Live](https://Rabgyen.github.io/movies-website)
+Check out the live app here: [Movie Website Live](https://rabgyen.github.io/movie-website/#/)
 
 🔧 Installation
 
